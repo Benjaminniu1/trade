@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benjamin's Links</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        /* Reset and global styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            color: #343a40;
+            text-align: center;
+        }
+        /* Card container */
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px;
+        }
+        /* Individual card */
+        .card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-decoration: none;
+            color: #495057;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+        }
+        .card i {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #0d6efd;
+        }
+        .card span {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            color: #6c757d;
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Benjamin's Useful Links</h1>
+    <div class="card-container">
+        <a href="https://www.google.com" class="card" target="_blank">
+            <i class="fas fa-search"></i>
+            <span>Google</span>
+        </a>
+        <a href="https://www.amazon.com" class="card" target="_blank">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Amazon</span>
+        </a>
+        <a href="https://www.youtube.com" class="card" target="_blank">
+            <i class="fas fa-video"></i>
+            <span>YouTube</span>
+        </a>
+        <a href="https://github.com" class="card" target="_blank">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+        </a>
+        <!-- 你可以在这里继续添加更多链接卡片 -->
+    </div>
+    <footer>
+        &copy; 2025 Benjamin Niu | <a href="https://benjaminniu1.github.io/Mysite003/" target="_blank">Home</a>
+    </footer>
+</body>
+</html>
